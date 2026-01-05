@@ -1,0 +1,113 @@
+
+---
+title: "Earthquake Damage Analysis Project Report"
+author: "Maham Fatima (ID), Ariba Zufikar (ID), Iqra Ashraf (ID)"
+date: "`r Sys.Date()`"
+output: pdf_document
+---
+
+
+## 1. Dataset Description
+
+### 1.1 USGS Earthquake Data
+- **Source**: United States Geological Survey Earthquake Hazards Program
+- **Time Period**: 2000-2024
+- **Records**: 8,786 global earthquakes
+- **Key Variables**: 
+  - Magnitude (mag)
+  - Location (latitude, longitude)
+  - Depth (km)
+  - Time and date
+  - Magnitude type (magType)
+
+### 1.2 EM-DAT Damage Data  
+- **Source**: International Disaster Database (EM-DAT)
+- **Time Period**: 2000-2024
+- **Records**: 807 earthquake damage events
+- **Key Variables**:
+  - Total Damage ('000 US$)
+  - Magnitude and scale
+  - Affected population metrics
+  - Country and region data
+
+## 2. Data Challenges
+
+### 2.1 Magnitude Scale Standardization
+- **Problem**: Multiple magnitude scales (Richter, Mw, ML, MD)
+- **Impact**: Inconsistent magnitude comparisons
+- **Solution**: Applied conversion factors to standardize to approximate Mw scale
+  - Richter scale values multiplied by 0.85 for approximation
+  - Mw values used as-is
+
+### 2.2 Missing Damage Data
+- **Problem**: Only 807 out of 8,786 earthquakes had recorded damage costs
+- **Impact**: Limited dataset for cost analysis
+- **Solution**: Focused analysis on available damage records, removed entries with missing cost data
+
+### 2.3 Data Integration Challenges
+- **Problem**: Different file formats (CSV vs Excel) and structures
+- **Solution**: Used R packages (readr, readxl) for format compatibility
+- **Column Mapping**: EM-DAT column names required verification ('Start Year' vs 'Year')
+
+### 2.4 Data Quality Issues
+- **Problem**: Inconsistent date formats and missing values
+- **Solution**: Used lubridate for date standardization, filtered valid entries
+
+## 3. Data Cleaning Steps
+
+### 3.1 USGS Data Cleaning Process
+1. **Column Selection**: Extracted essential columns (time, location, magnitude, depth)
+2. **Date Standardization**: Converted time to datetime format using lubridate
+3. **Year Extraction**: Created year column for temporal analysis
+4. **Data Filtering**: Removed entries with missing or invalid magnitude values
+5. **Output**: Cleaned dataset with 8,786 validated earthquake records
+
+### 3.2 EM-DAT Data Cleaning Process
+1. **Cost Conversion**: Transformed '000 US$ to actual USD values
+2. **Year Extraction**: Used 'Start Year' column for temporal consistency
+3. **Data Validation**: Filtered records with:
+   - Valid damage costs (non-NA, >0)
+   - Available magnitude data
+4. **Output**: 807 earthquake records with verified damage costs
+
+## 4. Data Transformation
+
+### 4.1 Severity Categorization System
+- **Catastrophic**: Magnitude ≥ 8.0
+- **Major**: Magnitude 7.0-7.9  
+- **Moderate**: Magnitude 6.0-6.9
+- **Minor**: Magnitude < 6.0
+
+### 4.2 Analytical Metrics Creation
+1. **Cost-per-Magnitude Ratio**: Total damage divided by earthquake magnitude
+2. **Damage per Affected**: Economic impact per affected person
+3. **Temporal Grouping**: Decade-based analysis (2000-2009, 2010-2019, 2020-2024)
+4. **Logarithmic Transformation**: Applied log10 to damage costs for normalized distribution
+
+## 5. Tools and Technologies
+
+### 5.1 Programming Language
+- **R**: Primary language for data processing
+- **RStudio**: Development environment
+
+### 5.2 Key R Packages
+- **dplyr**: Data manipulation and transformation
+- **readr**: CSV file reading
+- **readxl**: Excel file processing
+- **lubridate**: Date and time handling
+- **stringr**: String operations
+
+### 5.3 Version Control
+- **GitHub**: Repository hosting and collaboration
+- Standard folder structure for organized project management
+
+## 6. Key Findings and Insights
+
+- **Magnitude-Damage Correlation**: Strong positive relationship observed
+- **Regional Patterns**: Certain geographical areas show higher vulnerability
+- **Economic Impact Variability**: Damage costs vary significantly by country development level
+- **Data Completeness**: Highlighted gaps in global earthquake damage reporting
+
+## 7. Conclusion
+
+This project successfully integrated seismic and economic data to analyze earthquake damage patterns. The cleaning and transformation pipeline addressed multiple data challenges, resulting in a robust dataset for further analysis. The methodologies developed can be extended to other natural disaster research domains.
