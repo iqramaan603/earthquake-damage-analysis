@@ -1,0 +1,3 @@
+Dataset,Source,Total_Records,Total_Columns,Complete_Records,Completeness_Percent,Import_Date,Import_Time
+USGS Earthquake Catalog,United States Geological Survey,8786,22,890,10.13,2026-01-05,21:08:47
+EM-DAT Disaster Database,Centre for Research on Epidemiology of Disasters,807,46,0,0,2026-01-05,21:08:47

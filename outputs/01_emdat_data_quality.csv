@@ -1,0 +1,47 @@
+Variable,Total_Records,Missing_Count,Missing_Percent,Data_Type
+DisNo.,807,0,0,character
+Historic,807,0,0,character
+Classification Key,807,0,0,character
+Disaster Group,807,0,0,character
+Disaster Subgroup,807,0,0,character
+Disaster Type,807,0,0,character
+Disaster Subtype,807,0,0,character
+External IDs,807,184,22.8,character
+Event Name,807,682,84.51,character
+ISO,807,0,0,character
+Country,807,0,0,character
+Subregion,807,0,0,character
+Region,807,0,0,character
+Location,807,6,0.74,character
+Origin,807,799,99.01,character
+Associated Types,807,634,78.56,character
+OFDA/BHA Response,807,0,0,character
+Appeal,807,0,0,character
+Declaration,807,0,0,character
+AID Contribution ('000 US$),807,726,89.96,numeric
+Magnitude,807,145,17.97,numeric
+Magnitude Scale,807,143,17.72,character
+Latitude,807,123,15.24,numeric
+Longitude,807,123,15.24,numeric
+River Basin,807,802,99.38,character
+Start Year,807,0,0,numeric
+Start Month,807,0,0,numeric
+Start Day,807,9,1.12,numeric
+End Year,807,0,0,numeric
+End Month,807,1,0.12,numeric
+End Day,807,9,1.12,numeric
+Total Deaths,807,331,41.02,numeric
+No. Injured,807,239,29.62,numeric
+No. Affected,807,198,24.54,numeric
+No. Homeless,807,604,74.85,numeric
+Total Affected,807,36,4.46,numeric
+Reconstruction Costs ('000 US$),807,796,98.64,numeric
+"Reconstruction Costs, Adjusted ('000 US$)",807,796,98.64,numeric
+Insured Damage ('000 US$),807,731,90.58,numeric
+"Insured Damage, Adjusted ('000 US$)",807,731,90.58,numeric
+Total Damage ('000 US$),807,486,60.22,numeric
+"Total Damage, Adjusted ('000 US$)",807,486,60.22,numeric
+CPI,807,0,0,numeric
+Admin Units,807,58,7.19,character
+Entry Date,807,0,0,character
+Last Update,807,0,0,character

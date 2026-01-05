@@ -1,0 +1,300 @@
+year,country,location,magnitude,total_damage_usd,total_deaths,total_affected,disaster_type,disaster_subtype
+2000,China,"Yongren Xian, Yao'an Xian, Nanhua Xian, Dayao Xian areas (Chuxiong Yi district, Yunnan Sheng province), Xiangyun Xian area (Dali Bai district, Yunnan Sheng province)",5.9,73500000,7,1855007,Earthquake,Ground movement
+2000,China,"Mile Xian area (Honghe Hani and Yi district, Yunnan Sheng province), Qiubei Xian area (Wenshan Zhuang and Miao district, Yunnan Sheng province)",4.9,483000,1,10302,Earthquake,Ground movement
+2000,Iceland,"Grimsnes, Selfoss, Eyrarbakki, Stokkseyri city (Arnes provinces)",6.5,12000000,NA,108,Earthquake,Ground movement
+2000,Indonesia,"Totikum, Tinangkung, Liang villages (Banggai Kepulauan district, Sulawesi Tengah province), Banggai district (Sulawesi Tengah province)",7.6,30000000,45,52770,Earthquake,Ground movement
+2000,Indonesia,"Enggano island (Bengkulu Utara district, Bengkulu province)",6.7,41000000,103,204714,Earthquake,Ground movement
+2000,Iceland,Hella city (Rangarvalla province),6.5,12000000,NA,91,Earthquake,Ground movement
+2000,Indonesia,"Ciranggon village (Karawang district, Jawa Barat province)",5.4,2000000,NA,4124,Earthquake,Ground movement
+2000,Russian Federation,Ougklegorsk region (Sakhalinskaya Oblast Province),6.8,920000,NA,19108,Earthquake,Ground movement
+2000,China,"Wuding Xian area (Chuxiong Yi district, Yunnan Sheng province)",4.9,43000000,1,177611,Earthquake,Ground movement
+2000,United States of America,"Near Yountville city (Napa district, California province)",4.9,50000000,NA,25174,Earthquake,Ground movement
+2000,Japan,"Aimityoo, Kisimototyoo, Mizokutityoo, Saihakutyoo, Daisentyoo, Nawatyoo, Nakayamatyoo, Hieduson districts (Tottori province), Simane, Okayama provinces",6.7,500000000,NA,7132,Earthquake,Ground movement
+2000,Azerbaijan,"Absheron, Baku, Sumgayit districts (Absheron province)",6.8,10000000,31,3294,Earthquake,Ground movement
+2001,El Salvador,"Berlin, Alegria, Tecapan, Santiago de Maria districts (Usulutan province), Santa Tecla, Comasagua districts (La Libertad province) ; San Miguel, Santa Ana, Sonsonate, Cuscatlan, San Vicente, La Union, Ahuachapan, Cabanas, Morazan, Chalatenango, La Paz, La Libertad, San Salvador, Usulutan provinces",7.7,1500000000,844,1334529,Earthquake,Ground movement
+2001,Guatemala,Jutapia province,7.7,50000,6,152,Earthquake,Ground movement
+2001,India,"Ahmadabad, Amreli, Anand, Banas Kantha, Bharuch, Bhavnagar, Dahdod, Gandhinagar, Jamnagar, Junagadh, Kachchh, Kheda, Mahesana, Navsari, Patan, Porbandar, Rajkot, Sabar Kantha, Surat, Surendranagar, Vadodara districts (Gurajat province)",7.7,2623000000,20005,6321812,Earthquake,Ground movement
+2001,Pakistan,"Badin District, Tharparkar District, Mirpur Khas District districts (Sindh province)",7.7,500000,12,914292,Earthquake,Ground movement
+2001,El Salvador,"La Paz, Cuscatlan, San Vicente, San Salvador, Morazan, La Libertad provinces ; San Juan Tepezontes district (La Paz province), Cojutepeque district (Cuscatlan province)",6.6,348500000,315,256021,Earthquake,Ground movement
+2001,China,"Yajiang Xian, Kangding Xian areas (Garze Tibetan district, Sichuan Sheng province)",5.6,24000000,3,300109,Earthquake,Ground movement
+2001,United States of America,"Seattle city (King district), Tacoma city (Pierce district), Olympia city (Thurston district) (Washington province)",6.8,2000000000,1,400,Earthquake,Ground movement
+2001,Japan,"Hirosima, Ehime provinces",6.8,500000000,2,11261,Earthquake,Ground movement
+2001,China,"Shidian area (Baoshan district, Yunnan Sheng province)",5.6,31000000,2,150190,Earthquake,Ground movement
+2001,China,"Ninglang Yi Zizhixian area (Lijiang district, Yunnan Sheng province), Yanyuan Xian area (Liangshan Yi district, Sichuan Sheng province)",5.5,36000000,2,10605,Earthquake,Ground movement
+2001,Peru,"Arequipa, Moquegua, Tacna, Ayacucho provinces",8.4,300000000,145,349978,Earthquake,Tsunami
+2002,Türkiye,Bolvadin district (Afyon province),6.5,95000000,42,252327,Earthquake,Ground movement
+2002,Philippines,"General Santos city (South Cotabato district, Region XII (Soccsksargen) province), Kiamba area (Saranggani district, Region XII (Soccsksargen) province)",7.5,1714000,15,73451,Earthquake,Ground movement
+2002,Taiwan (Province of China),"Hualien area (Name Unknown district, Taiwan Sheng province)",7.1,25000000,4,500,Earthquake,Ground movement
+2002,Georgia,Tbilissi district (Tbilisi province),4.8,350000000,6,19156,Earthquake,Ground movement
+2002,Iran (Islamic Republic of),"Ab Garm, Buin Zahra, Avaj villages (Bueinzahra district, Ghazvin province), Shirin Su area (Kabudarahang district, Hamedan province), Razan district (Hamedan province), Abhar, Khodabandeh districts (Zanjan province)",6.5,300000000,227,111300,Earthquake,Ground movement
+2002,Italy,"San Guliano di Puglia town (Campobasso province, Molise region)",5.9,796000000,30,8533,Earthquake,Ground movement
+2002,Italy,Palermo Province (Sicilia Region),6,500000000,2,NA,Earthquake,Ground movement
+2003,Mexico,"Colima, Armeria, Coquimatlan, Ixtlahuacan, Cuahutemoc, Villa de Alvarez, Manzanillo, Minatitlan, Tecoman districts (Colima province), Zapotitlan de Vadillo, Toliman, Tonila, Pihuamo districts (Jalisco province)",7.6,116300000,29,178603,Earthquake,Ground movement
+2003,China,"Payzawat village (Jiashi Xian area, Kashgar district, Xinjiang Uygur Zizhiqu province), Bachu Xian, Yuepuhu Xian, Yingjisha Xian, Maigaiti Xian, Shule Xian, Shufu Xian, Kashi Shi areas (Kashgar district, Xinjiang Uygur Zizhiqu province)",6.3,157000000,268,517000,Earthquake,Ground movement
+2003,Italy,Alessandria Province (Piemonte Region),5,561352000,NA,232,Earthquake,Ground movement
+2003,Türkiye,"Bingol, Celtiksuyu, Sancak, Gokdere, Gozeler villages (Merkez district, Bingol province)",6.4,135000000,177,290520,Earthquake,Ground movement
+2003,Algeria,"Thenia, Zemmouri, Boumerdes, Dellys, Khemis El Khechna, Bordj Menaiel, Isser districts (Boumerdes province), Reghaia, Rouiba, Bab El Oued, Alger, Casbah, Hamma Anassers districts (Alger province)",6.8,5000000000,2266,210261,Earthquake,Ground movement
+2003,Japan,"Iwate, Miyagi, Yamagata, Akita, Aomori provinces",7,233000000,NA,2303,Earthquake,Ground movement
+2003,China,"Dayao Xian area (Chuxiong Yi district, Yunnan Sheng province)",6,75000000,16,1295584,Earthquake,Ground movement
+2003,Japan,"Sendaisi_Aobaku, Sendaisi_Daisiroku, Sendaisi_Izumiku, Sendaisi_Miyaginoku, Sendaisi_Wakabayasiku, Isinomakisi, Hurukawasi, Kasimadaimati, Nangootyoon, Narusetyoo, Yamototyoo, Yoneyamatyoo districts (Miyagi province)",5.5,411000000,NA,18191,Earthquake,Ground movement
+2003,China,"Lindong village (Balin-Zuo Qi area, Chifeng district, Nei Mongol Zizhiqu province), Tianshanzhen village (Aluke'erqin Qi area, Chifeng district, Nei Mongol Zizhiqu province)",5.4,167000000,4,455500,Earthquake,Ground movement
+2003,Iran (Islamic Republic of),"Shahr e Pir, Deberan, Deh No, Darreh Shur, Darya, Zarrin-Dasht, Hajjiabad villages (Darab district, Fars province), Jahrom district (Fars province)",5.8,21666000,1,17525,Earthquake,Ground movement
+2003,Japan,Hokkaidoo province,7.4,563000000,2,773,Earthquake,Ground movement
+2003,Russian Federation,"Kosh-Agachsky, Ust'-Ulagan, Ongudai, Shebalino towns (Altay Republic Province)",7.3,10600000,3,1805,Earthquake,Ground movement
+2003,China,"Dayao Xian area (Chuxiong Yi district, Yunnan Sheng province)",5.6,60000000,3,60056,Earthquake,Ground movement
+2003,China,"Minle Xian, Shandan Xian, Sunan Yugu Zizhixian areas (Zhangye district, Gansu Sheng province)",5.8,40000000,9,275043,Earthquake,Ground movement
+2003,China,"Zhaosu Xian area (Ili Kazakh district, Xinjiang Uygur Zizhiqu province)",6,1933000,11,6018,Earthquake,Ground movement
+2003,United States of America,"Paso Robles, Templeton, Atascadero, Cambria, Morro Bay, Oceano villages (San Luis Obispo district, California province)",6.5,200000000,2,160,Earthquake,Ground movement
+2003,Iran (Islamic Republic of),Bam district (Kerman province),6.6,500000000,26796,267628,Earthquake,Ground movement
+2004,Indonesia,"Kota Mataram, Lombok Barat districts (Nusatenggara Barat), Klungkung, Karangasem districts (Bali province)",5.8,12000000,1,30040,Earthquake,Ground movement
+2004,Indonesia,Nabire district (Papua province),7,1000000,37,14072,Earthquake,Ground movement
+2004,Morocco,"Tamassint village (Imrabten area, Bni Ouriagh sub-district, Al Hoceima district, Taza - Al Hoceima - Taounate province), Ajdir village (Ait Youssef Ouali area, Bni Ouriagh sub-district, Al Hoceima district, Taza - Al Hoceima - Taounate province), Ait Kamra, Bni Abdallah areas (Bni Ouriagh sub-district, Al Hoceima district, Taza - Al Hoceima - Taounate province), Imzouren sub-district (Al Hoceima district, Taza - Al Hoceima - Taounate province)",6.4,400000000,628,13465,Earthquake,Ground movement
+2004,China,"Xiwuzhumuqin Qi area (Xilin Gol district, Nei Mongol Zizhiqu province)",5.5,74000000,NA,190100,Earthquake,Ground movement
+2004,Iran (Islamic Republic of),"Nour, Baladeh cities (Nur district, Mazandaran province), Alamout area (Qasr-e shirin district, Ghazvin province), Taleghan area (Savojbolagh district, Tehran province), Chalus, Noshahr districts (Mazandaran province)",6.3,165000000,35,498,Earthquake,Ground movement
+2004,China,"Ludian Xian area (Zhaotong district, Yunnan Sheng province)",5.4,50000000,4,120600,Earthquake,Ground movement
+2004,Japan,"Odiyasi, Nagaokasi, Tookamatisi districts (Niigata province)",6.6,28000000000,40,62183,Earthquake,Ground movement
+2004,Indonesia,Nabire district (Papua province),7.1,55000000,32,12833,Earthquake,Ground movement
+2004,Bangladesh,"Barisal, Chittagong, Khulna provinces",9.1,500000000,2,NA,Earthquake,Tsunami
+2004,Indonesia,"Nangroe Aceh Darussalam, Sumatera Utara provinces",9.1,4451600000,165708,532898,Earthquake,Tsunami
+2004,India,"Kancheepuram, Villupuram, Nagapattinam, Thoothukudi, Tirunelveli Kattabo, Kanniyakumari, Chennai, Thiruvallur, Cuddalore, Pudukkottai, Ramanathapuram, Sivaganga, Thanjavur districts (Tamil Nadu province), Vishakhapatnam, East Godavari, West Godavari, Krishna, Guntur, Prakasam, Nellore districts (Andhra Pradesh province), Kollam, Alappuzha, Ernakulam districts (Kerala province), Puducherry, Karaikal district (Puducherry province), Andaman and Nicobar province",9.1,1022800000,16389,654512,Earthquake,Tsunami
+2004,Kenya,Mombassa district (Coast province),9.1,100000000,1,NA,Earthquake,Tsunami
+2004,Sri Lanka,"Jaffna, Kilinochchi, Mullativu, Trincomalee, Batticaloa, Ampara, Hambantota, Matara, Galle, Kalutara, Colombo, Gampaha, Puttalam, Vavuniya districts",9.1,1316500000,35399,1019306,Earthquake,Tsunami
+2004,Maldives,"Alifu Alifu, Alifu Dhaalu, Baa, Faafu, Gaafu Alifu, Gaafu Dhaalu, Haa Alifu, Haa Dhaalu, Kaafu, Laamu, Lhaviyani, Male', Meemu, Noonu, Raa, Seenu, Shaviyani, Thaa, Vaavu provinces",9.1,470100000,102,27214,Earthquake,Tsunami
+2004,Myanmar,"Kawthoung, Pyapon, Pathein districts (Ayeyawaddy province), Kawthoung district (Taninthayi province), Sittwe district (Rakhine province)",9.1,500000000,71,15700,Earthquake,Tsunami
+2004,Malaysia,"Barat Daya, Timur Laut district (Pulau Pinang province)",9.1,500000000,80,5063,Earthquake,Tsunami
+2004,Somalia,"Hafun village (Iskushuban district, Bari province), Garacad village (Jariiban district, Mudug province), Eyl district (Nugaal province), Marka, Baraawe districts (Shabelle Hoose province)",9.1,100000000,298,105083,Earthquake,Tsunami
+2004,Seychelles,"Anse Aux Pins, Anse Boileau, Anse Etoile, Anse Royale, Au Cap, Baie Lazare, Beau Vallon, Bel Air, Belombre, Cascade, English River, Glacis, Grande Anse Mahe, La Digue, Les Mamelles, Mont Buxton, Mont Fleuri, Plaisance, Pointe Larue, Port Glaud, Praslin, Roche Caiman, St Louis, Takamaka provinces",9.1,30000000,3,4830,Earthquake,Tsunami
+2004,Thailand,"Krabi, Phangnga, Phuket, Ranong, Satun, Trang provinces",9.1,1000000000,8345,67007,Earthquake,Tsunami
+2004,Germany,"Waldkirch, Emmendingen towns (Freiburg district, Baden-Wuerttemberg Province)",4.8,12000000,NA,150,Earthquake,Ground movement
+2004,Slovenia,"Kobarid, Bovec districts (Goriska Province)",5.2,10000000,1,605,Earthquake,Ground movement
+2005,Iran (Islamic Republic of),"Rooein Abad, Akbar, Asghar, Dehaafkan, Behabad, Sardkooyeh, Fathabad, Motaharabad, Eslam Abad, Arjomandieh, Baharestan villages (Zarand district, Kerman province)",6.4,80000000,612,94766,Earthquake,Ground movement
+2005,Japan,Hukuoka province,6.6,400000000,1,3535,Earthquake,Ground movement
+2005,South Africa,"Klerksdorp, Stilfontein villages (Dr Kenneth Kaunda District Municipality district, North West province)",5,20000000,2,58,Earthquake,Ground movement
+2005,Chile,"Iquique, Alto Hospicio towns (Iquique district, Tarapaca province), Pozo Almonte, Pica, Camina, Huara, Colchane towns (Tamarugal district, Tarapaca province)",7.8,5000000,11,27645,Earthquake,Ground movement
+2005,Peru,"Arequipa district (Arequipa province), Ilo, General Sanchez Cerro, Mariscal Nieto districts (Moquega province), Candarave, Jorge Basadre, Tacna, Tarata districts (Tacna province) ; Punta de Bombon (Islay district, Arequipa province)",7.8,50000,NA,NA,Earthquake,Ground movement
+2005,Afghanistan,Jalalabad district (Nangarhar province),7.6,50000,1,NA,Earthquake,Ground movement
+2005,India,Administrative unit not available districts (Jammu and Kashmir province),7.6,1000000000,1309,156622,Earthquake,Ground movement
+2005,Pakistan,"Bisham Tehsil, Chakisar Tehsil areas (Shangla District district, North-West Frontier province), Palas Sub-Division area (Kohistan District district, North-West Frontier province), Abbottabad District, Mansehra District, Batagram District districts (North-West Frontier province), Gujranwala District, Gujrat District, Rawalpindi District districts (Punjab province), Islamabad District district (Islamabad province),",7.6,5200000000,73338,5128309,Earthquake,Ground movement
+2006,China,"Mojiang area (Pu'er district, Yunnan Sheng province)",4.6,6900000,NA,68761,Earthquake,Ground movement
+2006,Iran (Islamic Republic of),"Aleshtar village (Selseleh district, Lorestan province), Silakhor village (Dorud district, Lorestan province), Borugerd, Khorramabad districts (Lorestan province)",6.1,42262000,63,161418,Earthquake,Ground movement
+2006,Russian Federation,"Apuka, Khailino and Vyvenka villages, Korf-Tilichiki area (Koryakskiy Okrug province)",7.6,55000000,NA,12040,Earthquake,Ground movement
+2006,Indonesia,"Kulonprogo, Sleman, Kota Yogyakarta, Gunungkidul, Bantul districts (Daerah Istimewa Yogyakarta province), Purworejo, Kota Klaten, Magelang, Klaten, Boyolali districts (Jawa Tengah province)",6.3,3100000000,5778,3177923,Earthquake,Ground movement
+2006,Indonesia,"Tasikmalaya, Kota Tasikmalaya, Ciamis, Sukabumi, kota Sukabumi, Garut districts (Jawa Barat province), Cilacap, Kebumen, Banyumas districts (Jawa Tengah province), Gunungkidul, Bantul district (Daerah Istimewa Yogyakarta province)",7.7,55000000,802,35543,Earthquake,Tsunami
+2006,Tajikistan,"Kumsangir village (Kolhosobadskiy districts, Khatlon province), Panj Jamoat village (Piynjskiy districts, Khatlon province)",5.6,22000000,3,15427,Earthquake,Ground movement
+2006,China,Chifeng district (Nei Mongol Zizhiqu province),4.7,291000,NA,12000,Earthquake,Ground movement
+2006,United States of America,Hawai province,6.7,150000000,NA,3529,Earthquake,Ground movement
+2007,Indonesia,"Tanahdatar, Solok, Kota Solok, Padangpariaman, Kota Padangpanjang, Kota Payakumbuh, Kota Bukitinggi, Agam, Limapuluhkoto, Kota Pariaman districts (Sumatera Barat province)",6.3,200000000,67,137660,Earthquake,Ground movement
+2007,Japan,"Nanao, Wajima districts (Isikawa province), Niigata, Toyama provinces",6.7,250000000,1,41027,Earthquake,Ground movement
+2007,China,Pu'er district (Yunnan Sheng province),6.1,342000000,3,329,Earthquake,Ground movement
+2007,Japan,"Aikawamati, Akadomarimura, Hatanomati, Izumozakimati, Kanaimati, Kariwamura, Kasiwazakisi, Manomati, Nagaokasi, Niigatasi, Odiyasi, Ogimati, Sanzyoosi, Sawatamati, Yosidamati, Zyooetusi districts (Niigata province), Nagano, Toyama provinces",6.6,12500000000,9,14000,Earthquake,Ground movement
+2007,Russian Federation,"Yuzhno-Sakhalinsk, Nevelsk towns (Sakhalinskaya Oblast Province)",6.2,420000000,2,25012,Earthquake,Ground movement
+2007,Peru,"Pisco, Ica, Chincha districts (Ica province), Canete, Lima districts (Lima province) ; Paracas city (Pisco district, Ica province), San Vicente de Canete city (Canete district, Lima province)",8,600000000,593,658331,Earthquake,Ground movement
+2007,Indonesia,"Bengkulu, Jambi, Riau, Sumatera Barat provinces",8.4,500000000,25,459567,Earthquake,Ground movement
+2007,Chile,"Tocopilla, Maria Elena, Quillagua town (Topicalla Province, Antofagasta Region), Mejillones (Antofagasta Province, Antofagasta Region)",7.7,100000000,2,25155,Earthquake,Ground movement
+2007,United Kingdom of Great Britain and Northern Ireland,"Folkestone town (Kent district, England province)",4.6,60000000,NA,4501,Earthquake,Ground movement
+2008,Democratic Republic of the Congo,Bukavu district (Sud-Kivu province),5.9,7000000,11,17355,Earthquake,Ground movement
+2008,China,"Wenchuan Xian, Aba Xian areas (Ngawa Tibetan and Qiang district, Sichuan Sheng province), Chengdu Shi area (Chengdu district, Sichuan Sheng province), Deyang Shi, Mianzhu areas (Deyang district, Sichuan Sheng province), Beichuan Xian, Mianyang Shi areas (Mianyang district, Sichuan Sheng province), Gansu Sheng, Chongqing Shi, Guizhou Sheng, Hubei Sheng, Hunan Sheng, Henan Sheng, Shaanxi Sheng, Shanxi Sheng, Yunnan Sheng provinces",7.9,85000000000,87476,45976596,Earthquake,Ground movement
+2008,Japan,"Mizusawasi, Moriokasi districts (Iwate province), Tukidatetyoo, Hurukawasi, Sendaisi_Aobaku, Sendaisi_Daisiroku, Sendaisi_Izumiku, Sendaisi_Miyaginoku, Sendaisi_Wakabayasiku districts (Miyagi province), Akita province",6.9,167000000,23,448,Earthquake,Ground movement
+2008,Japan,Hatinohesi district (Aomori province),6.8,110000000,1,470,Earthquake,Ground movement
+2008,China,"Huili area (Liangshan Yi district, Sichuan Sheng province), Miyi area (Panzhihua district, Sichuan Sheng province), Kunming, Chuxiong Yi, Zhaotong, Lijiang, Dali Bai districts (Yunnan Sheng province)",6,492000000,40,1000589,Earthquake,Ground movement
+2008,Pakistan,"Khanozai village (Pishin District district, Balochistan province), Kawas village (Ziarat District district, Balochistan province), Harnai area (Sibi District district, Balochistan province)",6.4,10000000,166,75320,Earthquake,Ground movement
+2008,Colombia,"Quetame district (Cundinamarca province), Meta province",5.9,10000000,11,1754,Earthquake,Ground movement
+2009,Indonesia,"Manokwari , Sorong districts (Papua Barat province)",7.7,10000000,5,4250,Earthquake,Ground movement
+2009,Costa Rica,"Alajuela, Alfaro Ruiz, Grecia, Poas, Valverde Vega districts (Alajuela province), Barva, Heredia, Santa Barbara, Sarapiqui districts (Heredia province)",6.1,200000000,31,128618,Earthquake,Ground movement
+2009,China,"Chabucha'er Xibo Zizhixian, Zhaosu areas (Ili Kazakh district, Xinjiang Uygur Zizhiqu province)",5.1,3100000,NA,4549,Earthquake,Ground movement
+2009,Indonesia,Kepulauan-talaud district (Sulawesi Utara province),7.2,9000000,NA,3049,Earthquake,Ground movement
+2009,Italy,"Aquila, Villa Sant'Angelo, Borgo di Castelnuovo Onna, Poggio Picenze, Tormintarte, Totani, Poggio di Roio, Massa d'Albe, Tempera, Paganica, Fossa towns (L'Aquila Province, Abruzzo region)",6.3,2500000000,300,72000,Earthquake,Ground movement
+2009,Honduras,"La Ceiba, Tela districts (Atlantida province), La Lima, Omoa, Puerto Cortes, San Pedro Sula districts (Cortes province), Jesus De Otoro, Guanaja, Roatan, Jose Santos Guardiola districts (Islas De Bahia province), Ceguaca, Chinda, Gualala, Ilama, Las Vegas, Petoa, San Jose De Colimas, Santa Barbara, Trinidad districts (Santa Barbara province), El Progreso, Olanchito districts (Yoro province)",7.3,100000000,7,50136,Earthquake,Ground movement
+2009,China,"Guantun village (Yao'an Xian area, Chuxiong Yi district, Yunnan Sheng province), Dali Bai district (Yunnan Sheng province)",5.7,315000000,1,65336,Earthquake,Ground movement
+2009,Japan,"Sizuokasi, Yaidusi, Sagaratyoo, Huziedasi, Simadasi, Kakegawasi, Haibaratyoo districts (Sizuola province), Tookyoo province",6.2,400000000,1,25319,Earthquake,Tsunami
+2009,Indonesia,"Cianjur, Bandung, Kota Bandung, Garut, Tasikmalaya, Kota Tasilmalaya, Sukabumi, Kota Bogor, Bogor, Ciamis, Sumedang, Kuningan, Kota Banjar, Purwakarta, Kota Cimahi, Kota Sukabumi districts (Jawa Barat province), Cilacap district (Jawa Tengah province), Dki Jakarta province",7,160000000,128,339792,Earthquake,Ground movement
+2009,Philippines,"Norala, Sto. Nino areas (South Cotabato district, Region XII (Soccsksargen) province)",5.7,90000,NA,392,Earthquake,Ground movement
+2009,Tonga,Niuatoputapu island (Administrative unit not available province),8.1,9500000,9,507,Earthquake,Tsunami
+2009,Samoa,Administrative unit not available province,8.1,124040000,148,5584,Earthquake,Tsunami
+2009,Indonesia,"Agam, Kepulauan Mentawai, Kota Bukitinggi, Kota Padang, Kota Padangpanjang, Kota Pariaman, Kota Pasaman, Kota Pasaman Barat, Kota Payakumbuh, Kota Sawahlunto, Kota Solok, Limapuluhkoto, Padangpariaman, Solok, Solok Selatan, Pesisir Selatan, Sawahlunto/sijunjung, Tanahdatar districts (Sumatera Barat province), Keranci, Merangin districts (Jambi province)",6.6,2200000000,1195,2501798,Earthquake,Ground movement
+2009,Indonesia,"Raba village (Kota Bima district, Nusatenggara Barat province)",7.6,2430000,2,1510,Earthquake,Ground movement
+2010,Tajikistan,"Uskrogh, Rogh, Payshanbeobod, Gishkhun, Dashtirogh, Rokharv, Punichuguni Jamak villages (Vanchskiy district, Badakhshoni province)",5.4,1500000,NA,7840,Earthquake,Ground movement
+2010,Haiti,"Port-au-prince, Kenscoff municipalities (Port-au-Prince district), Croix-des-Bouquets municipality (Croix-des-Bouquets district), Leogane, Petit-Goave, Grand-Goave municipalities (Leogane) (Ouest province), Jacmel municipality (Jacmel district, Sud Est province), Les Cayes municipality (Cayes district, Sud province), Jeremie municipality (Jeremie district, Grande Anse province), Gonaives municipality (Gonaives district, Artibonite province)",7,8000000000,222570,3700000,Earthquake,Ground movement
+2010,United States of America,"Ferndale, Eureka cities (Humboldt district, California province)",6.5,12500000,NA,630,Earthquake,Ground movement
+2010,China,"Moxizhen village (Suining district, Sichuan Sheng province)",5.1,4400000,1,10515,Earthquake,Ground movement
+2010,Chile,"Biobio province, Libertador Gral. Bernardo O'higgins, Valparaiso, Araucania, Metropolitana Santiago, Maule Provinces",8.8,30000000000,562,2671556,Earthquake,Tsunami
+2010,Mexico,Mexicali district (Baja California province),7.2,1150000000,2,25232,Earthquake,Ground movement
+2010,China,"Yushu Xian area (Name Unknown district, Qinghai Sheng province)",6.9,500000000,2968,112000,Earthquake,Ground movement
+2010,New Zealand,Christchurch city (Canterbury province),7,6500000000,NA,300002,Earthquake,Ground movement
+2010,Serbia,Kraljevo town (Raski Province),5.5,132260000,2,27030,Earthquake,Ground movement
+2010,Taiwan (Province of China),Taiwan Sheng province,6.3,1000000000,NA,96,Earthquake,Ground movement
+2011,New Zealand,Christchurch city (Canterbury province),6.1,15000000000,181,301500,Earthquake,Ground movement
+2011,China,"Pingyuanzhen village (Yingjiang area, Dehong Dai and Jingpo district, Yunnan Sheng province)",5.5,290000000,25,5440,Earthquake,Ground movement
+2011,Japan,"Hokkaidoo, Akita, Aomori, Yamagata, Miyagi, Iwate, Hukusima, Tookyoo, Ibaraki, Totigi, Gunma, Saitama, Tiba, Kanagawa, Nagano provinces",9.1,210000000000,19846,368820,Earthquake,Tsunami
+2011,Myanmar,"Tarlay area (Tachileik district, Shan (E) province)",6.9,3600000,74,21277,Earthquake,Ground movement
+2011,Spain,"Lorca municipality (Murcia district, Region de Murcia)",5.1,200000000,10,15300,Earthquake,Ground movement
+2011,Türkiye,Simav district (Kutahya province),5.8,244000000,3,10121,Earthquake,Ground movement
+2011,New Zealand,"Canterbury, Nelson-marlborough, Otago, Southland, Westland provinces",5.9,3000000000,1,345,Earthquake,Ground movement
+2011,Indonesia,"Subulussalam city (Aceh Singkil district, Nangroe Aceh Darussalam province)",6.7,5850000,10,NA,Earthquake,Ground movement
+2011,Türkiye,"Van, Bitlis, Hakkari provinces",7.1,1500000000,604,32938,Earthquake,Ground movement
+2011,China,"Yining, Gongliu areas (Ili Kazakh district, Xinjiang Uygur Zizhiqu province)",5.6,56400000,NA,143000,Earthquake,Ground movement
+2012,Philippines,"Tayasan area (Negros Oriental district, Region VII (Central Visayas) province)",6.7,8900000,113,320277,Earthquake,Ground movement
+2012,Mexico,"Guerrero, Oaxaca, Mexico provinces",7.4,320000000,2,49011,Earthquake,Ground movement
+2012,Chile,"Parral town (Linares district, Maule province), Santiago district (Metropolitana province), Biobio district (Biobio province)",7.1,100000000,1,24297,Earthquake,Ground movement
+2012,Italy,"Finale Emilia, Mirandola towns (Modena Province, Emilia-romagna Region), Sant'Agostino area (Ferrara province, Emilia-romagna Region)",6,15800000000,7,11050,Earthquake,Ground movement
+2012,China,"Ninglang Yi Zizhixian area (Liangshan Yi district, Sichuan Sheng province), Yanyuan Xian area (Lijiang district, Yunnan Sheng province)",5.5,300000000,4,34234,Earthquake,Ground movement
+2012,Iran (Islamic Republic of),"Varzeghan village (Ahar district, East Azarbayejan province), Heris, Tabriz districts (East Azarbayejan province)",6.4,500000000,306,61546,Earthquake,Ground movement
+2012,China,Xinjiang Uygur Zizhiqu province,6.3,68000000,NA,155052,Earthquake,Ground movement
+2012,Costa Rica,"Abangares, Carillo, Hojancgan, Liberia, Nicoya, Nandayure, Santacruz districts (Guanacaste province), Alajuela, Alafaro Ruiz, Atenas, Grecia, Naranjo, Poas, San Carlos, San Ramon, Valverde Vega, Upala districts (Alajuela province), Acosta, Puriscal, San Jose districts (San Jose province), Limon districts (Limon province), Barva, Sarapiqui districts (Heredia province), Aguirre, Garabito, Puntaneras districts (Puntarenas province)",7.6,45000000,2,762,Earthquake,Ground movement
+2012,China,"Yiliang area (Zhaotong district, Yunnan Sheng province), Weining area (Bijie district, Guizhou Sheng province)",5.5,1000000000,81,744821,Earthquake,Ground movement
+2012,Guatemala,"San Marcos, Quetzaltenango, Solola, Retalhuleu, Quiché, Totonicapan, Huehuetenango, Suchitepequez, Chimaltenango, Sacatepequez, Guatemala provinces",7.4,210000000,44,1321742,Earthquake,Ground movement
+2012,Myanmar,"Chaung-U area (Monywa district, Sagaing province), Kyaukmyaung village (Shwebo district, Sagaing province), Myaung area (Sagaing district, Sagaing province), Mogok, Singu, Thabeikkyin areas (Pyin-Oo-Lwin district, Mandalay province), Kyaukse district (Mandalay province)",6.8,1170000,38,1486,Earthquake,Ground movement
+2012,Philippines,"Guian town (Eastern Samar district, Region VIII (Eastern Visayas) province)",7.6,3244000,1,28879,Earthquake,Ground movement
+2012,China,Xinjiang Uygur Zizhiqu province,5.3,96000000,NA,5500,Earthquake,Ground movement
+2012,China,Xinjiang Uygur Zizhiqu province,5.9,84000000,NA,36641,Earthquake,Ground movement
+2013,Solomon Islands,Santa Cruz islands (Temotu (Adminitrative unit not available) province),8,2000000,10,3329,Earthquake,Tsunami
+2013,Colombia,"Narino, Cauca, Risaralda, Quindio,Valle Del Cauca provinces",6.9,4000000,NA,10015,Earthquake,Ground movement
+2013,China,"Eryuan Xian, Yangbi Yi Zizhixian, Yunlong Xian areas (Dali Bali district, Yunnan Sheng province)",5.2,56000000,NA,427740,Earthquake,Ground movement
+2013,Iran (Islamic Republic of),"Shonbeh ,Kaki villages (Dashty district, Bushehr province), Baghan,Tasouj villages (Shiraz district, Fars province)",6.4,600000000,37,4350,Earthquake,Ground movement
+2013,China,"Lushan area (Ya'an district, Sichuan Sheng province)",6.6,6800000000,198,2198785,Earthquake,Ground movement
+2013,India,Administrive unit not available district (Jammu and Kashmir province),5.7,120000000,3,59350,Earthquake,Ground movement
+2013,Taiwan (Province of China),Taiwan Sheng province,6.2,1100000,4,1519,Earthquake,Ground movement
+2013,Indonesia,"Aceh Tengah, Bener Meriah districts (Nangroe Aceh Darussalam province)",6.1,130000000,48,55935,Earthquake,Ground movement
+2013,China,"Gannan Tibetan, Longnan, Dingxi, Tianshui, Baiyin, Lanzhou districts (Gansu Sheng province)",5.9,1000000000,95,123887,Earthquake,Ground movement
+2013,New Zealand,"Wellington's Central Business Center, Paraparaumu, Wainuiomata, Porirua, Hutt Valley areas (Wellington province)",6.5,50000000,NA,13840,Earthquake,Ground movement
+2013,China,"Benzilan village (Deqin Xian area, Deqen Tibetan district, Yunnan Sheng province)",5.6,155000000,3,538050,Earthquake,Ground movement
+2013,Pakistan,"Awaran District, Chagai District, Gwadar District, Kech District, Khuzdar District, Panjgur District districts (Balochistan province)",7.7,100000000,399,185749,Earthquake,Ground movement
+2013,Philippines,"Catigbian village (Bohol district, Region VII (Central Visayas) province), Cebu, Siquijor, Negros Oriental districts (Region VII (Central Visayas) province), Negros Occidental, Iloilo, Guimaras districts (Region VI (Western Visayas) province)",7.1,51459000,230,3222224,Earthquake,Ground movement
+2013,Guatemala,"Ciudad Tecun Uman city (Ayutla district, San Marcos province)",6.4,2000000,1,572,Earthquake,Ground movement
+2013,China,"Badong area (Enshi Tujia and Miao district, Hubei Sheng province), Zigui, Xingshan areas (Yichang district, Hubei Sheng province)",5.1,6300000,NA,90500,Earthquake,Ground movement
+2013,Taiwan (Province of China),"Puli city (Name Unknown district, Taiwan Sheng province)",5.9,1000000,1,97,Earthquake,Ground movement
+2013,China,Dali Bai district (Yunnan Sheng province),5.1,38000000,NA,80555,Earthquake,Ground movement
+2014,Greece,"Lixouri, Kounopetra, Fiskardo villages (Kefalonia Isl., Kefallinias district, Ionioi Nisoi province)",6.1,178000000,NA,2023,Earthquake,Ground movement
+2014,Iran (Islamic Republic of),"Bastak city (Bandar-elengeh district, Hormozgan province)",5.2,2000000,1,330,Earthquake,Ground movement
+2014,China,"Yutian Xian area (Khotan district, Xinjiang Uygur Zizhiqu province)",6.9,174000000,NA,450000,Earthquake,Ground movement
+2014,Chile,"Arica y Painacota province, Alto Hospicio commune (Iquique district, Tarapaca province)",8.2,100000000,6,513387,Earthquake,Ground movement
+2014,Nicaragua,Managua province,6.6,3000000,2,12281,Earthquake,Ground movement
+2014,China,"Xiluoduzhen village (Zhaotong district, Yunnan Sheng province)",5.4,80000000,NA,75021,Earthquake,Ground movement
+2014,Thailand,"Chiang Rai, Chiang Mai, Lampang, Lamphun, Mae Hong Son, Phayao, Phrae, Nan provinces",6.1,62000000,1,17523,Earthquake,Ground movement
+2014,China,"Yingjiang area (Dehong Dai and Jingpo district, Yunnan Sheng province)",5.8,60000000,NA,225015,Earthquake,Ground movement
+2014,Greece,"Limnos Island (Lesvou district, Voreio Aigaio province), Samothrace Island (Evrou district, Anatoliki Makedonnia Kai Thraki province)",6.9,450000000,3,75002,Earthquake,Ground movement
+2014,China,"Yingjiang area (Dehong Dai and Jingpo district, Yunnan Sheng province)",5.9,2000000,NA,184723,Earthquake,Ground movement
+2014,China,"Longtoushanzhen, Zhaotong cities (Ludian area, Zhaotong district, Yunnan Sheng province), Qiaojia area (Zhaotong district, Yunnan Sheng province), Huize area (Qujing district, Yunnan Sheng province), Guizhou Sheng, Sichuan Sheng provinces",6.2,5000000000,731,1120513,Earthquake,Ground movement
+2014,Iran (Islamic Republic of),"Moormoori village (Abdanan district, Ilam province), Tape Hamane Oliya, Tape Hamane Sofla villages (Dehloran district, Ilam province)",6,43000000,NA,12250,Earthquake,Ground movement
+2014,United States of America,"San Francisco Bay (San Francisco district) , Napa Valley (Napa district) ; Sonoma, Solano district (California province) ; Vallejo, Mare Island cities (Solano district, California province)",6.02,700000000,1,3250,Earthquake,Ground movement
+2014,China,"Yongping Xian area (Dali Bai district, Yunnan Sheng province)",6.1,274000000,1,255324,Earthquake,Ground movement
+2014,China,Sichuan Sheng province,5.9,50000000,5,82355,Earthquake,Ground movement
+2014,Japan,"Hakuba village (Hakubamura district, Nagano province)",6.2,2000000,NA,2657,Earthquake,Ground movement
+2015,China,"Shawan area (Tacheng district, Xinjiang Uygur Zizhiqu province)",5.1,14650000,NA,8640,Earthquake,Ground movement
+2015,China,"Zhenkang Xian, Cangyuan Wa Zizhixian, Gengma Dai-Wa Zizhixian areas (Lincang district, Yunnan Sheng province)",5.2,15000000,NA,2032,Earthquake,Ground movement
+2015,Nepal,"Gorkha area (Gandaki district, Western province), Dolakha, Ramechhap areas (Janakpur district, Central province), Bagmati district (Central province)",7.8,5174000000,8831,5639722,Earthquake,Ground movement
+2015,Malaysia,Ranau district (Sabah province),6,2000,24,10,Earthquake,Ground movement
+2015,China,"Xilkiqi village (Pishan area, Khotan district, Xinjiang Uygur Zizhiqu province)",6.4,3200000,4,3048,Earthquake,Ground movement
+2015,Chile,"Araucania, Atacama, Biobio, Coquimbo, Libertador Gral. Bernardo O’Higgins, Maule, Metropolitana, Valparaiso provinces",8.3,800000000,19,681499,Earthquake,Tsunami
+2015,Kyrgyzstan,"Chong-Alay, Alay, Kara-Suu, Kara-Kulja, Aravan districts (Osh province)",5.6,12000000,NA,16780,Earthquake,Ground movement
+2015,Tajikistan,"Murgabskiy, Rushanskiy, Shugnanskiy, Vanchskiy, Kalay-Humbskiy districts (Badakhshoni Kuni province)",7.2,5000000,2,7976,Earthquake,Ground movement
+2015,Timor-Leste,Dili province,6.5,4000000,NA,2003,Earthquake,Ground movement
+2016,India,"Guwahati city (Kamrup district, Assam province), East Imphal, West Imphal, Senapati, Thoubal, Bishnupur, Tamenglong districts (Manipur province)",6.7,75000000,8,10808,Earthquake,Ground movement
+2016,Taiwan (Province of China),"Tainan city (Name Unkown district, Taiwan Sheng province)",6.4,700000000,117,525,Earthquake,Ground movement
+2016,Japan,Kumamoto province (Kyushu Isl.),6.5,38000000000,9,120800,Earthquake,Ground movement
+2016,Ecuador,"Guayaquil district (Guayas province), Muisne district (Esmeraldas province), Portoviejo district (Manabi province), Santo Domingo de los Tsachilas, Los Ríos, Santa Elena provinces",7.8,2000000000,672,389364,Earthquake,Ground movement
+2016,Japan,"Kumamoto, Fukuoka, Saga, Oita, Miyazaki provinces",7.3,20000000000,49,298432,Earthquake,Ground movement
+2016,Italy,"Amatrice, Accumoli, Pescara del Tronto, Arquataa, Posta (Rieti and Ascoli Piceno provinces)",6.2,5000000000,296,4854,Earthquake,Ground movement
+2016,United Republic of Tanzania,"Bukoba, Karagwe, Missenyi district (Kagera province)",5.9,458000000,17,139601,Earthquake,Ground movement
+2016,North Macedonia,Skopje province,5.1,10000000,NA,100,Earthquake,Ground movement
+2016,Republic of Korea,Kyonju,5.4,21000000,NA,29832,Earthquake,Ground movement
+2016,Italy,"Visso, Ussita (Macerata district, Marche province)",6.1,200000000,1,3027,Earthquake,Ground movement
+2016,Italy,"Norcia (Perugia district, Umbria province)",6.5,200000000,NA,22292,Earthquake,Ground movement
+2016,Myanmar,"Magway, Mandalay, Rakhine, Sagaing provinces",6.8,10000000,4,1152,Earthquake,Ground movement
+2016,New Zealand,"Culverden, Kaikoura (Canterbury province), Wellington province",7.8,3900000000,2,50,Earthquake,Tsunami
+2016,Indonesia,"Pidie Jaya district (Nangroe Aceh Darussalam province, Sumatra Isl.)",6.5,100000000,104,86018,Earthquake,Ground movement
+2016,China,Xinjinag Uygur Zizhiqu province,6.6,5500000,1,37200,Earthquake,Ground movement
+2016,Japan,"Kurayoshi city (Kurayosisi district, Tottori province)",6.2,100000000,NA,493,Earthquake,Ground movement
+2016,United States of America,Cushing (Oklahoma),5,20000000,NA,120,Earthquake,Ground movement
+2016,China,Near Shihezi district (Xinjiang Uygur Zizhiqu province),5.9,135000000,NA,9120,Earthquake,Ground movement
+2016,China,Shimen (Yunnan - Dali Bai),4.8,60000000,2,5000,Earthquake,Ground movement
+2017,Italy,"Avezzano, Campotosto, Montereale, Capitignano, Ortolano di Campoposto, Mopolino (L’Aquila); Csatel Castagna, Csatigkione Messer Raimondo, Prati di Tivo (Teramao); Abruzzo (Pescara), Lazio (Rieti), Marche (Ascoli Piceno, Macerata, Fermo, Ancona) region",5.3,18000000,29,11,Earthquake,Ground movement
+2017,Philippines,Surigao Del Norte district (Region XIII (Caraga) province),6.7,13974000,8,16857,Earthquake,Ground movement
+2017,China,Yangbi (Yunnan province),5,31000000,NA,2106,Earthquake,Ground movement
+2017,China,Xinjiang region,5.4,2000000,8,4583,Earthquake,Ground movement
+2017,Philippines,"Verde Island Passage (Tingloy, Maricaban Island). Batangas and Laguna provinces",5.9,2000000,NA,25000,Earthquake,Ground movement
+2017,Iran (Islamic Republic of),"Kopet Dag Mountain, North Khorasan province (Bojnord, Maneh, Samarghan, Ghasre-Ghajar, Qorbour, Langer, Bidak)",5.6,2000000,3,2262,Earthquake,Ground movement
+2017,Philippines,"Kananga (Leyte Isl), Ormoc City, Carigara",6.5,4364000,3,16500,Earthquake,Ground movement
+2017,China,"Aba prefecture, Jiuzhaigou County (Sichuan province)",6.5,500000000,29,218325,Earthquake,Ground movement
+2017,Mexico,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",8.1,2300000000,98,1200250,Earthquake,Ground movement
+2017,Mexico,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",7.1,6000000000,369,256000,Earthquake,Ground movement
+2017,Iran (Islamic Republic of),"Qasre-Shirin, Gilane-Garb, Kermanshah, Sare-Pule-Zahab, , Islamabad- E- Gharb, Dalahoo, Javanrood (Ezgeleh), Salase-Babajani (Kermanshah province), Ilam city, Mehran City (Ilam)",7.3,740000000,444,209000,Earthquake,Ground movement
+2018,Indonesia,"Jakarta, Sukabumi, Bogor , Bogor city (Java), Cianjur, Lebak, Pandeglang, Serang (Banten)",6,80000000,1,13811,Earthquake,Ground movement
+2018,Papua New Guinea,Southern Highlandsand Hela provinces,7.5,61000000,145,544300,Earthquake,Ground movement
+2018,Taiwan (Province of China),Hualian,6.4,100000000,84,285,Earthquake,Ground movement
+2018,Japan,"Hyogo, Kyoto, Nara, Osaka Prefectures",5.5,3250000000,5,20715,Earthquake,Ground movement
+2018,China,Ningjiang (Jilin province),5.1,29000000,NA,12000,Earthquake,Ground movement
+2018,Indonesia,"North Lombok, East Lombok, West Lombok, Central Lombok, Mataram districts (West Nusa Tenggara province)",6.4,29000000,14,102852,Earthquake,Ground movement
+2018,Indonesia,"Lombok, sumbawa",6.9,790000000,564,516927,Earthquake,Ground movement
+2018,Iran (Islamic Republic of),Tazeh Abad district (Kermanshah),5.9,10000000,NA,5042,Earthquake,Ground movement
+2018,Indonesia,Lombok Isl.,6.9,5000000,10,779,Earthquake,Ground movement
+2018,China,Yuxi (Yunnan province),5,50000000,NA,18024,Earthquake,Ground movement
+2018,Japan,"Atsuma village, Abira, Sapporo (Hokkaido)",6.6,1250000000,41,6280,Earthquake,Ground movement
+2018,Indonesia,"Dongalla, Sigi (dongalla), Parigi Moutong, Palu, Poso, Mamuju Utara (Celebas Isl., Central Sulawesi)",7.5,1450000000,4140,2000000,Earthquake,Tsunami
+2018,Iran (Islamic Republic of),Sarpol-e Zahab (Kermanshah province),6.3,10000000,NA,716,Earthquake,Ground movement
+2019,China,Sichuan Province,4.9,2000000,2,32772,Earthquake,Ground movement
+2019,Philippines,Castillejos (Zambales),6.1,50000000,25,15555,Earthquake,Ground movement
+2019,China,Yibin (Sichuan province),5.8,1300000000,13,244220,Earthquake,Ground movement
+2019,United States of America,Ridgecrest (Califronia),7.1,200000000,NA,150,Earthquake,Ground movement
+2019,Philippines,Itbayat Island (Batanes Province),6,5258000,9,3027,Earthquake,Ground movement
+2019,Albania,"Durres, Tirana Counties",5.6,45000000,NA,4608,Earthquake,Ground movement
+2019,Pakistan,Mirpur district (Southern Azad Jammu and Kashmir Territory),5.6,17000000,39,130398,Earthquake,Ground movement
+2019,Iran (Islamic Republic of),Varnakesh village (Mianeh County); Torkamanchay City (Mianeh County) - East Azerbaijan Province,5.9,90000000,6,23084,Earthquake,Ground movement
+2019,Albania,"Durrës, Kruje, Tiranë, Lezhë",6.4,700000000,51,202913,Earthquake,Ground movement
+2020,Puerto Rico,"Ponce City, San Juan, Yauco, Guayanilla, Lajas, Guanica",6.4,800000000,4,5078,Earthquake,Ground movement
+2020,Türkiye,Sivrice District (Elazig province); Malatya Provinces),6.7,340000000,41,70607,Earthquake,Ground movement
+2020,Croatia,Zagreb,5.4,6800000000,1,78942,Earthquake,Ground movement
+2020,Puerto Rico,"Ponce, Peñuelas, Guayanilla provinces",5.4,150000000,NA,150,Earthquake,Ground movement
+2020,China,Qiaojia and Ludian (Yunnan province),5.1,17000000,4,3324,Earthquake,Ground movement
+2020,Mexico,South Oaxaca State (Mexico),7.4,75000000,10,24393,Earthquake,Ground movement
+2020,Philippines,Bicol Region,6.6,2500000,1,4980,Earthquake,Ground movement
+2020,Türkiye,"Izmir Bornova, Bayrakli and Karsiyaka",7,450000000,115,6034,Earthquake,Ground movement
+2020,Croatia,"Sisak, Petrinja, Glina, Hrvatska Kostajnica, Zagreb county, Karlovac county",6.4,6223400000,8,149407,Earthquake,Ground movement
+2021,Indonesia,"Mamuju, Majene, Polewali Mandar districts (West Sulawesi Province)",6.2,58700000,110,100653,Earthquake,Ground movement
+2021,Iran (Islamic Republic of),"Esfahan, Kohgiluyeh and Boyer-Ahmad provinces",5.6,10000000,2,257724,Earthquake,Ground movement
+2021,Japan,Namie region,7.1,7700000000,1,7892,Earthquake,Ground movement
+2021,Greece,"Larissa, Elassona (Larisis) , Tyrnavos (Larisis) , Farkadona (Trikalon) (Thessalie)",5.8,10000000,NA,2711,Earthquake,Ground movement
+2021,Japan,Honshu Island,7,550000000,NA,611,Earthquake,Ground movement
+2021,China,Xinjiang Uygur Autonomous Region,5.4,125000000,3,195,Earthquake,Ground movement
+2021,China,"Yanbi, Yongping (Yunnan province)",6.1,516000000,3,39028,Earthquake,Ground movement
+2021,Haiti,"Nippe, Grand Anse and the Sud departments",7.2,1620071000,2575,702763,Earthquake,Ground movement
+2021,China,"Lu County, Sichuan Province",5.4,250000000,3,24395,Earthquake,Ground movement
+2021,Mexico,Southern Guerrero State,7,200000000,3,21951,Earthquake,Ground movement
+2021,Greece,"Arkalochori, Archontiko, Roussochoria, Patsideros, Heraklion, Minoa Pediadas",6,30000000,1,2336,Earthquake,Ground movement
+2021,Iran (Islamic Republic of),Bandar Abbas County (central Hormozgan Province),6.3,165000000,1,36588,Earthquake,Ground movement
+2021,China,Jiangcheng Hani and Yi Autonomous County (Yunnan province),5.7,71000000,NA,19210,Earthquake,Ground movement
+2021,Lao People's Democratic Republic,Phongsaly province,5.7,120000,NA,NA,Earthquake,Ground movement
+2022,China,"Lijiang, Ninglang Yi, Yulong Naxi (Yunnan)",5.4,54000000,NA,29030,Earthquake,Ground movement
+2022,Indonesia,"Banten, Jawa Barat",6.6,23000000,NA,15390,Earthquake,Ground movement
+2022,China,"Gansu, Ningxia, Qinghai Province",6.6,541000000,NA,26499,Earthquake,Ground movement
+2022,Indonesia,"Pasaman Regency, West Pasaman Regency (West Sumatra Province)",6.1,39000000,15,24903,Earthquake,Ground movement
+2022,Japan,Fukushima Prefecture,7.3,8800000000,3,741,Earthquake,Ground movement
+2022,Bosnia and Herzegovina,Ljubinje and Capljina,5.6,26000000,1,1052,Earthquake,Ground movement
+2022,China,"Baoxing, Lushan counties (Sichuan province)",5.8,42000000,4,13541,Earthquake,Ground movement
+2022,Iran (Islamic Republic of),"Kooshk, Konkh, Berke Seflin, Saye Khosh, Gavmiri, Chahderaz, Tang Sim, Doab, Basaeidoo, Chah Sahrghi, Gooran, Sayeh Khosh (Hormozgan Province)",6.1,143000000,5,22300,Earthquake,Ground movement
+2022,Philippines,"Abra, Benguet, Ilocos Sur, Pangasinan, Mountain Province, Nueva Vizcaya",7,151000000,10,502856,Earthquake,Ground movement
+2022,China,Sichuan province,6.6,2300000000,118,130400,Earthquake,Ground movement
+2022,Taiwan (Province of China),"Hualien, Kaohsiung City and Taitung City",6.5,50000000,1,140,Earthquake,Ground movement
+2022,Mexico,"Colima, Michoacán, Jalisco States",7.6,25000000,2,17886,Earthquake,Ground movement
+2022,Philippines,"Abra Province (northern Luzon), Ilocos, Cordillera Administrative Region, and Cagayan Valley",6.4,1400000,NA,147422,Earthquake,Ground movement
+2022,Türkiye,"Düzce, Sakarya, Bolu, Zonguldak, Bursa, Istanbul",6.1,50000000,2,306,Earthquake,Ground movement
+2022,United States of America,Humboldt County (California),6.4,250000000,2,12,Earthquake,Ground movement
+2023,Iran (Islamic Republic of),"Khoy, Firoraq (Azerbaïdjan province)",5.7,50000000,NA,41678,Earthquake,Ground movement
+2023,Iran (Islamic Republic of),"Firouragh district, Khoy county (West Azerbaijan)",5.9,255000000,3,262404,Earthquake,Ground movement
+2023,Syrian Arab Republic,"Aleppo, Lattakia, Hama; Harim (Idlib); Tartous; Atmeh, Sarmada, Atareb, and Kafr Takharim",7.8,8900000000,5670,8011774,Earthquake,Ground movement
+2023,Türkiye,"Gaziantep; Pazarcik District (Kahramanmaras); Sanliurfa, Diyarbakir, Adana, Adiyaman, Osmaniye, Hatay, Kilis, Elazig, Malatya",7.8,34000000000,53000,16107000,Earthquake,Ground movement
+2023,China,Yunnan Province,5.3,30000000,NA,8410,Earthquake,Ground movement
+2023,France,"La Laigne, Benon, Mauzé-sur-le-Mignon, Saint Hilaire-la-Palud and Cram-Chaban (Nouvelle-Aquitaine Region); Charente-Maritime",4.8,445000000,NA,752,Earthquake,Ground movement
+2023,China,Dezhou and Liaocheng,5.4,35000000,NA,399,Earthquake,Ground movement
+2023,Morocco,"Al Haouz and Taroudant Provinces; Marrakech; Ouarzazate, Azilal, Chichaoua",6.8,7000000000,2946,845674,Earthquake,Ground movement
+2023,Afghanistan,Herat region,5.4,217000000,1480,276950,Earthquake,Ground movement
+2023,Nepal,Jajarkot and Rukum Districts of Karnali Province,5.7,100000000,154,300366,Earthquake,Ground movement
+2023,Philippines,"Glan, Kiamba, Polompok, and General Santos City (Davao Occidental in Region XI, southern Mindanao)",6.7,25393000,11,99578,Earthquake,Ground movement
+2023,Philippines,"Hinatuan Municipality( Surigao Del Sur Province, Caraga Region, Mindanao)",7.6,22712000,3,721076,Earthquake,Ground movement
+2023,China,Gansu province; Haidong (Qinghai province),5.9,1000000000,151,600980,Earthquake,Ground movement
+2024,Japan,"Noto, Wajima, Suzu (Ishikawa department); Niigata, Toyama, Fukui, Gifu, Osaka and Hyogo Prefectures",7.5,15000000000,551,492555,Earthquake,Ground movement
+2024,China,Xinjiang Province,5.6,430000000,6,12572,Earthquake,Ground movement
+2024,Indonesia,Gresik Regency (East Java province),6.4,40000000,NA,144522,Earthquake,Ground movement
+2024,Taiwan (Province of China),Hualien region,7.4,2530000000,20,2369,Earthquake,Ground movement
+2024,Indonesia,"Bandung Regency, West Java Province",5.1,30000000,1,2875,Earthquake,Ground movement
+2024,Vanuatu,NA,7.3,100000000,14,80265,Earthquake,Ground movement

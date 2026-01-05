@@ -119,7 +119,7 @@ emdat_clean <- emdat_raw %>%
   # Convert damage costs from thousands to actual USD
   mutate(
     total_damage_usd = `Total Damage ('000 US$)` * 1000,
-    year = as.numeric(Year),
+    year = as.numeric(`Start Year`),
     magnitude = as.numeric(Magnitude)
   ) %>%
   # Filter for valid damage and magnitude data

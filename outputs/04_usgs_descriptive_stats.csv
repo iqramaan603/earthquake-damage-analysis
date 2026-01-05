@@ -1,0 +1,9 @@
+Metric,Value
+Total Earthquakes,8786
+Mean Magnitude,5.87
+Median Magnitude,5.79
+Std Dev Magnitude,0.41
+Min Magnitude,5.5
+Max Magnitude,9.1
+Mean Depth (km),20.3
+Median Depth (km),13

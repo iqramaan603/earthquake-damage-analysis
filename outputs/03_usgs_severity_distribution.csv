@@ -1,0 +1,5 @@
+severity,count,percent,avg_magnitude,avg_depth
+Minor,6190,70.45,5.67,20.1
+Moderate,2358,26.84,6.26,20.4
+Major,218,2.48,7.29,25.4
+Catastrophic,20,0.23,8.32,26.4
